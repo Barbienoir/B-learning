@@ -1,0 +1,348 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    
+}
+.header {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #FFFFFF;
+    /* position: fixed; */
+    z-index: 1000px;
+}
+.logo img{
+
+    width: 3rem;
+    height: 3rem;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+.btn{
+    gap: 2rem;
+    
+}
+.btn .jaune{
+   
+    background-color: #FF9900;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+  border: none;
+    color: white;
+    /* #009688 */
+}
+.btn .vert{
+    background-color: #009688;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: none;
+    color: white;
+    
+}
+/* ------------------------------section1------------------- */
+.section1{
+    font-family: Monserat;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* background-color: #FFFFFF; */
+}
+.p1{
+    max-width: 500px;
+}
+.hero img{
+    width: 30vw;
+    height:40vh ;
+    background-size: cover;
+}
+.vert-over{
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    outline: none;
+    color: #FF9900;
+    border:1px solid #FF9900;
+}
+.vert-over:hover{
+    background-color: #FF9900;
+    color: white;
+}
+/* ----------------Section2------------------ */
+
+ /* ---------------------------------------------------------------------- */
+/* CARTE PRINCIPALE (CONTAINER) */
+/* ---------------------------------------------------------------------- */
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  /* background-color: dodgerblue; */
+  padding: 5px;
+  gap: 5px;
+}
+.cards {
+    border: 1px solid #e0e0e0; 
+    width: 300px; 
+    
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    
+    overflow: hidden; 
+    margin: 20px; 
+}
+
+.card img {
+    width: 100%; 
+    height: auto; 
+    display: block; 
+}
+
+
+.contenu {
+    padding: 15px; 
+}
+
+.matière {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    margin-bottom: 10px; /* Espace après la ligne "Gestion de projet | Débutant" */
+}
+
+/* Style des tags (Gestion de projet, Débutant) */
+.p-bleue, .p-orange {
+    padding: 3px 8px; /* Padding interne pour donner l'effet de "tag" */
+    font-size: 0.8em;
+    font-weight: bold;
+    border-radius: 5px; /* Bordure légèrement arrondie */
+}
+
+.p-bleue {
+    color: #3172C9;
+    background-color: #e6f0fa; 
+}
+
+.p-orange {
+    color: #FF9900;
+    background-color: #fff4e6; 
+}
+
+/* Titre */
+.titre h6 {
+    font-size: 1.2em;
+    margin-top: 0;
+    margin-bottom: 20px; /* Ajouter de l'espace sous le titre */
+    line-height: 1.3;
+}
+
+/* 2836 apprenants */
+.nbrappreants {
+    text-align: right; /* Le nombre est aligné à droite dans le prototype */
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 15px;
+}
+.duree {
+    display: flex;
+    gap: 15px; /* Augmenter l'écart entre Durée et Sections */
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0; /* Ligne de séparation */
+    margin-bottom: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* Ligne modérateur / Prix */
+.moderateur {
+    display: flex;
+    justify-content: space-between; /* Assure l'espace entre le modérateur et le prix */
+    align-items: center;
+}
+
+.moderateur p {
+    margin: 0; /* Supprimer les marges par défaut des paragraphes */
+    font-size: 0.9em;
+}
+
+/* Le 'MS' encadré */
+.moderateur .ms-initials {
+    background-color: #f0f0f0; /* Couleur de fond pour le carré */
+    border-radius: 50%; /* Rendre le carré rond */
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: #555;
+    margin-right: 5px;
+}
+
+.p-vert {
+    color: #009688; /* Vert plus prononcé pour "Gratuit" */
+    font-weight: bold;
+    font-size: 1.1em;
+}
+/* -----------------container3------------------------------ */
+
+.section3{
+    background-color: #F5F9F8;
+    text-align: center;
+}
+.icons{
+    font-size: 2rem;
+    color: #FF9900;
+}
+.carte{
+     border: 1px solid #e0e0e0; 
+    width: 300px; 
+    
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+    overflow: hidden; 
+    margin: 20px; 
+}
+.carte:hover {
+    transform: scale(1.3);
+}
+/* ------------------------------- -------------------------------------- */
+.section5{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.btn-module{
+    background-color: transparent;
+    border: 1px soli black;
+    border-radius: 9px;
+    padding: 10px;
+    box-shadow: 1px;
+    
+}
+
+.btn-module:active{
+background-color: #FF9900;
+}
+.btns{
+    display: flex;
+    /* justify-content: space-evenly; */
+    align-items: center;
+    gap: 2px;
+}
+.btn-explore{
+    border: none;
+    background-color: #009688;
+    border-radius: 8px;
+    color: white;
+    padding: 10px;
+    box-shadow: 4px;
+}
+.btn-explore form:hover {
+    background-color: white;
+    color: #3172C9;
+}
+.fa-check{
+    color: #009688;
+    font: 16px;
+}
+.hero1 img{
+max-width: 300px;
+border-radius: 50%;
+}
+.vrai p{
+    font-size: 16px;}
+/* }----------------- -------------------------------------- */
+.section6{
+    background-color: #009688;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin: 15px;
+}
+.btn-formation{
+    border: 1px solid #009688;
+    background-color: #009688;
+    border-radius: 8px;
+    color: white;
+    padding: 10px;
+    box-shadow: 4px;
+}
+.btn-formation:hover {
+    background-color: white;
+    color: #009688;}
+    /* ------------------------ --------------------------------- */
+    
+        .faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ddd; /* Ligne de séparation */
+    margin-bottom: 0;
+}
+
+/* Style de l'élément actif (celui avec la bordure bleue en haut) */
+.active-item {
+    border-top: 3px solid #007bff; /* Bordure bleue */
+}
+
+/* Cache la ligne de séparation de l'élément actif pour un meilleur rendu */
+.active-item:not(:last-child) {
+    border-bottom: none;
+}
+
+/* Style de l'en-tête (summary) */
+summary {
+    padding: 15px 10px;
+    cursor: pointer;
+    font-weight: 500;
+    list-style: none; /* Cache l'icône par défaut */
+    position: relative;
+    background-color: #fff;
+    transition: background-color 0.1s ease;
+}
+
+/* Ajout d'une flèche (ou chevron) pour indiquer le déploiement */
+summary::after {
+    content: '⌵'; /* Caractère flèche vers le bas */
+    position: absolute;
+    right: 15px;
+    font-size: 1.2em;
+    line-height: 1;
+    transform: rotate(0deg);
+    transition: transform 0.2s ease;
+}
+
+/* Rotation de la flèche lorsque la section est ouverte */
+details[open] summary::after {
+    transform: rotate(-180deg); /* Flèche vers le haut ou rotation */
+}
+
+/* Style du contenu de la réponse (p) */
+.faq-item p {
+    padding: 10px 15px 15px;
+    margin: 0;
+    background-color: #fff;
+    color: #555;
+    font-size: 0.95em;
+    border-top: 1px solid #eee; /* Ligne fine au-dessus du contenu */
+}
